@@ -41,7 +41,7 @@ const styles = {
   message: {
     fontSize: "18px",
     color: "red",
-    fontSize: "30px",
+    // fontSize: "30px",
   },
   number: {
     fontSize: "40px",
@@ -65,7 +65,7 @@ const styles = {
     border: "none",
     borderRadius: "5px",
     font:"bolder",
-    fontSize:"large",
+    // fontSize:"large",
   },
 };
 
